@@ -1,0 +1,88 @@
+{
+  "info": {
+    "_postman_id": "demo-actividad1-coleccion",
+    "name": "Actividad1 API Tareas",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Crear tarea",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Ejemplo tarea\",\n  \"description\": \"Descripción\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tareas",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "tareas"]
+        }
+      }
+    },
+    {
+      "name": "Obtener tareas",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/tareas",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "tareas"]
+        }
+      }
+    },
+    {
+      "name": "Editar tarea",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Tarea editada\",\n  \"description\": \"Nueva descripción\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tareas/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "tareas", "1"]
+        }
+      }
+    },
+    {
+      "name": "Eliminar tarea",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "http://localhost:5000/api/tareas/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "tareas", "1"]
+        }
+      }
+    },
+    {
+      "name": "Marcar como completada",
+      "request": {
+        "method": "PATCH",
+        "url": {
+          "raw": "http://localhost:5000/api/tareas/1/completar",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "tareas", "1", "completar"]
+        }
+      }
+    }
+  ]
+}
