@@ -73,4 +73,4 @@ Las tareas se almacenan en una lista en memoria (`List<TaskModel>`). Al reinicia
 
 ---
 
-**Autor:** Tu Nombre
+**Autor:** Jorge Luis Garzon Parada
